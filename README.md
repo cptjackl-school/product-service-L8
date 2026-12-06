@@ -16,7 +16,7 @@ The app does not rely on any other services, so you can run it locally without a
 
 ### Running the app
 
-To run the app, clone the repo, open a terminal, and navigate to the `product-service` directory. Then run the following command:
+To run the app, clone the repo, open a terminal, and navigate to the `product-service` directory. Then run the following command
 
 ```bash
 cargo run
